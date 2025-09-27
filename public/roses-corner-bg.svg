@@ -1,0 +1,20 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="800" fill="none"/>
+  <g>
+    <g opacity="0.7">
+      <path d="M80 80 C120 40, 180 40, 220 80 C260 120, 260 180, 220 220 C180 260, 120 260, 80 220 C40 180, 40 120, 80 80 Z" fill="#f43f5e"/>
+      <path d="M100 120 C140 100, 180 140, 160 180 C140 220, 100 200, 120 160 Z" fill="#f9a8d4"/>
+      <ellipse cx="150" cy="150" rx="30" ry="15" fill="#fff" opacity="0.3"/>
+    </g>
+    <g opacity="0.7">
+      <path d="M1120 720 C1160 680, 1220 680, 1180 720 C1140 760, 1080 760, 1120 720 Z" fill="#f43f5e"/>
+      <path d="M1140 740 C1180 720, 1200 760, 1160 780 C1120 800, 1140 760, 1140 740 Z" fill="#f9a8d4"/>
+      <ellipse cx="1160" cy="760" rx="20" ry="10" fill="#fff" opacity="0.3"/>
+    </g>
+    <g opacity="0.5">
+      <path d="M600 60 C650 20, 750 20, 800 60 C850 100, 850 200, 800 240 C750 280, 650 280, 600 240 C550 200, 550 100, 600 60 Z" fill="#f43f5e"/>
+      <ellipse cx="700" cy="120" rx="40" ry="20" fill="#f9a8d4"/>
+      <ellipse cx="700" cy="120" rx="20" ry="10" fill="#fff" opacity="0.3"/>
+    </g>
+  </g>
+</svg>

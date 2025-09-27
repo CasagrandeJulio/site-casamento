@@ -3,7 +3,6 @@
 :root {
   --background: #ffffff;
   --foreground: #171717;
-}
 
 @theme inline {
   --color-background: var(--background);
@@ -19,8 +18,19 @@
   }
 }
 
-body {
+
+
+html, body, #__next, main, .min-h-screen {
   background: var(--background);
+  background-image: url('/background/Captura de tela 2025-09-27 173108.png');
+  background-repeat: repeat;
+  background-size: 400px 400px;
   color: var(--foreground);
+  text-shadow: 0 2px 8px rgba(0,0,0,0.18), 0 1px 2px rgba(0,0,0,0.25);
   font-family: Arial, Helvetica, sans-serif;
+  min-height: 100vh;
+  position: relative;
 }
+}
+
+

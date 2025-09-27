@@ -19,10 +19,26 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
+      <head>
+        <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&display=swap" rel="stylesheet" />
+      </head>
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
-        {children}
+        <div className="w-full flex justify-end items-center p-4 bg-white shadow fixed top-0 left-0 z-50">
+          <div className="relative group">
+            <button className="px-4 py-2 bg-gray-100 rounded-lg shadow hover:bg-gray-200 focus:outline-none">
+              Menu
+            </button>
+            <div className="absolute right-0 mt-2 w-40 bg-white border rounded-lg shadow-lg opacity-0 group-hover:opacity-100 group-focus:opacity-100 transition-opacity duration-200 pointer-events-auto">
+              <a href="/" className="block px-4 py-2 hover:bg-gray-100">Home</a>
+              <a href="/presentes" className="block px-4 py-2 hover:bg-gray-100">Presentes</a>
+            </div>
+          </div>
+        </div>
+        <div className="pt-20">{/* Add padding to avoid overlap with fixed menu */}
+          {children}
+        </div>
       </body>
     </html>
   );
